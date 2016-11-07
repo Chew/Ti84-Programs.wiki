@@ -5,47 +5,12 @@
 ##Table of Contents
 * Basic Tutorial
 * Hints and Tips
-* Detailed Walk-through of Program
 
 ##Basic Tutorial
 Once the program is ran, you will be greeted.
+You must then select the boss's difficulty. 0 is a guaranteed win, as the Boss "Multiplier" is 1, so the damage dealt can only be 0 or 1. 1 is considered "Easy" and multiplies the random number by 5, and will usually take damage every turn. 2 is considered "Normal" and will multiply the random number by 10. (A random number is .4238462343, nothing before the decimal, that's why it's rounded and multiplied)
+Then, keep pressing 1 until someone wins or loses. 
+That's it! Hooray!
 
 ##Hints and Tips
-
-##Detailed Walk-through
-Line of Code |
-`100→B 
-
-100→H  
-Repeat C=0 or C=1  
-Disp "SET BOSS DIFFICULTY"  
-Input C  
-If C=0  
-Then  
-1→E  
-End  
-If C=1  
-Then  
-5→E  
-End  
-End  
-Repeat B≤0 or H≤0  
-Disp "BOSS HEALTH:",B  
-Disp "YOUR HEALTH:",H  
-Disp "SELECT ATTACK"  
-Input A  
-If A=1  
-Then  
-round(rand*10,0→D
-B-D→B
-End
-round(rand*E,0→D
-H-D→H
-End
-If H≤0
-Then
-Disp "LOSE
-Disp "HEALTH LEFT",B
-Else
-Disp "WIN
-Disp "HEALTH LEFT",H`
+No hints generally as there is no strategy, just select difficulty 0 for win.
